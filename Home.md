@@ -1,4 +1,7 @@
-# Heading 1
+# Table of Contents
+1. [Heading 2](#Heading-2)
+2. [Heading 3](#Heading-3)
+
 
 ## Heading 2
 
