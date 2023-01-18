@@ -1,11 +1,11 @@
-# How to make a career change at 35+!
+# How to make a career change at 36+!
 
 # Table of Contents
-1. [Heading 2](#Heading-2)
+1. [Take some time to thing about what you've accomplished until now](#take-some-time-to-think-about-youve-accomplished-until-now)
 2. [Heading 3](#Heading-3)
 
 
-## Take some time to think about what you accomplished until now 
+## Take some time to think about what you've accomplished until now 
 
 If you are over 35 years old and you've been working since you were on your twenties, you probably have a lot of experience that can help you in your new career. You don't need to put everything behind and start a new chapter as a blank page. You can profit from what you've done so far, even if you're drastically changing your path -- you just have to pray that the recruiters and the AI of platforms like Gupy will notice that! 
 
@@ -21,13 +21,9 @@ Remember: you have a lot that you carry with you. An opportunity will come. You 
 
 Everything is knowledge, everything is growth. You just have to be patience. And, of course, work a bit for free, do some sample jobs, build a portfolio on your own, use your imagination, create creative wikis to prove that you can write, that you can think, that you can work and deserve to work. 
 
-<div align="center">
-<a href="https://gifdb.com/gif/zendaya-woosag-deep-breath-and-relax-mym6eh4rgtl9z9wf.html?embed=true">
-</div>
+![Deep breath and relax](https://github.com/luisakiefer/writing-sample/blob/main/Zendaya%20Woosag%20Deep%20Breath%20And%20Relax.gif)
 
-![An image of a sheep](https://github.com/luisakiefer/writing-sample/blob/main/IMG_4561.jpeg)
-
-### Heading 3 
+## Work for free  
 Trying to add a YouTube video 
 
 <div align="center">
